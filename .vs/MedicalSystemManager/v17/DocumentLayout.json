@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{FF34F840-41CD-4218-A729-00FBF8BD256E}|GenomicData\\GenomicData.csproj|d:\\algebra\\5.semestar\\pppk\\ivonaprojectspppk\\medicalsystemmanager\\genomicdata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{FF34F840-41CD-4218-A729-00FBF8BD256E}|GenomicData\\GenomicData.csproj|solutionrelative:genomicdata\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{09993DC6-0D72-422F-9940-4AE34C42EF44}|BL\\BL.csproj|d:\\algebra\\5.semestar\\pppk\\ivonaprojectspppk\\medicalsystemmanager\\bl\\security\\passwordhashprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09993DC6-0D72-422F-9940-4AE34C42EF44}|BL\\BL.csproj|solutionrelative:bl\\security\\passwordhashprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,40 +35,14 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "PasswordHashProvider.cs",
-              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\BL\\Security\\PasswordHashProvider.cs",
-              "RelativeDocumentMoniker": "BL\\Security\\PasswordHashProvider.cs",
-              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\BL\\Security\\PasswordHashProvider.cs",
-              "RelativeToolTip": "BL\\Security\\PasswordHashProvider.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-03T11:24:32.065Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "launchSettings.json",
-              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\Properties\\launchSettings.json",
-              "RelativeDocumentMoniker": "GenomicData\\Properties\\launchSettings.json",
-              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\Properties\\launchSettings.json",
-              "RelativeToolTip": "GenomicData\\Properties\\launchSettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-03T11:24:22.006Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\DoctorPlatform\\appsettings.json",
-              "RelativeDocumentMoniker": "DoctorPlatform\\appsettings.json",
-              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\DoctorPlatform\\appsettings.json",
-              "RelativeToolTip": "DoctorPlatform\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\appsettings.json",
+              "RelativeDocumentMoniker": "GenomicData\\appsettings.json",
+              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\appsettings.json",
+              "RelativeToolTip": "GenomicData\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-12-03T11:23:57.569Z",
+              "WhenOpened": "2025-12-03T11:27:31.452Z",
               "EditorCaption": ""
             },
             {
@@ -105,7 +83,44 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PasswordHashProvider.cs",
+              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\BL\\Security\\PasswordHashProvider.cs",
+              "RelativeDocumentMoniker": "BL\\Security\\PasswordHashProvider.cs",
+              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\BL\\Security\\PasswordHashProvider.cs",
+              "RelativeToolTip": "BL\\Security\\PasswordHashProvider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T11:24:32.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "GenomicData\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\GenomicData\\Properties\\launchSettings.json",
+              "RelativeToolTip": "GenomicData\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T11:24:22.006Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\DoctorPlatform\\appsettings.json",
+              "RelativeDocumentMoniker": "DoctorPlatform\\appsettings.json",
+              "ToolTip": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\DoctorPlatform\\appsettings.json",
+              "RelativeToolTip": "DoctorPlatform\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-03T11:23:57.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "PrescriptionController.cs",
               "DocumentMoniker": "D:\\Algebra\\5.semestar\\PPPK\\IvonaProjectsPPPK\\MedicalSystemManager\\DoctorPlatform\\Controllers\\PrescriptionController.cs",
               "RelativeDocumentMoniker": "DoctorPlatform\\Controllers\\PrescriptionController.cs",
@@ -113,8 +128,7 @@
               "RelativeToolTip": "DoctorPlatform\\Controllers\\PrescriptionController.cs",
               "ViewState": "AgIAAGUAAAAAAAAAAAAcwHsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-02-02T12:17:50.418Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-02-02T12:17:50.418Z"
             }
           ]
         }
