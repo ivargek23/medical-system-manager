@@ -1,0 +1,59 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload</title>
+</head>
+<body>
+    <h1>Upload File</h1>
+    <form id="uploadForm" enctype="multipart/form-data" onsubmit="uploadFile(); return false;">
+        <label for="fileInput">Select a file:</label>
+        <input type="file" id="fileInput" name="file" />
+        <button type="submit">Upload</button>
+    </form>
+    <div id="responseMessage" style="margin-top: 20px;"></div>
+
+    <script>
+        const uploadEndpoint = "http://localhost:5189/api/GeneExpression/upload";
+
+        async function uploadFile() {
+            const fileInput = document.getElementById('fileInput');
+            const selectedFile = fileInput.files[0];
+
+            if (!selectedFile) {
+                displayMessage('Please select a file before uploading.', 'error');
+                return;
+            }
+
+            const formData = new FormData();
+            formData.append("file", selectedFile);
+
+            try {
+                const response = await fetch(uploadEndpoint, {
+                    method: 'POST',
+                    body: formData,
+                    cache: 'no-store'
+                });
+
+                if (response.ok) {
+                    const data = await response.json();
+                    displayMessage(`File uploaded successfully. Object ID: ${data.objectId}`, 'success');
+                } else {
+                    const errorText = await response.text();
+                    displayMessage(`Error: ${errorText}`, 'error');
+                }
+            } catch (error) {
+                console.error('Error:', error);
+                displayMessage(`An error occurred: ${error.message}`, 'error');
+            }
+        }
+
+        function displayMessage(message, type) {
+            const responseDiv = document.getElementById('responseMessage');
+            responseDiv.textContent = message;
+            responseDiv.style.color = type === 'success' ? 'green' : 'red';
+        }
+    </script>
+</body>
+</html>

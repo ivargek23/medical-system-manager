@@ -1,0 +1,48 @@
+﻿@using DAL.Models
+@model DoctorPlatform.ViewModels.MedicationVM
+
+@{
+    ViewData["Title"] = "Create";
+}
+
+<div class="row">
+    <div class="col-md-4" style="margin:auto; position:center;">
+        <h1>Create medication</h1>
+
+        <hr/>
+
+        <form asp-action="Create">
+            <div class="form-group">
+                <label asp-for="Name" class="control-label"></label>
+                <input asp-for="Name" class="form-control mt-2" />
+                <span asp-validation-for="Name" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Description" class="control-label"></label>
+                <textarea asp-for="Description" class="form-control mt-2" rows="5" cols="1"></textarea>
+                <span asp-validation-for="Description" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="Dosage" class="control-label"></label>
+                <input asp-for="Dosage" class="form-control mt-2" />
+                <span asp-validation-for="Dosage" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="TypeOfMedication" class="control-label"></label>
+                <select asp-for="TypeOfMedication" asp-items="Html.GetEnumSelectList<TypeOfMedication>()" class="form-select mt-2">
+                    <option value="">Select type of medication</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Create" class="btn btn-primary mt-3" />
+                <a asp-action="Index" class="btn btn-outline-secondary mt-3">Back to List</a>
+            </div>
+        </form>
+
+    </div>
+</div>
+
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

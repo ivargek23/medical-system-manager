@@ -1,0 +1,24 @@
+﻿.control-label
+{
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.form-control {
+    margin-bottom: 5px;
+}
+
+.row {
+    justify-content: center;
+    margin: auto;
+    width: 100%;
+}
+
+form {
+    width: 100%;
+    border: 1px solid blue;
+    border-radius: 10px;
+    background: linear-gradient(to right, green, blue);
+    padding: 10px;
+    color: white;
+}

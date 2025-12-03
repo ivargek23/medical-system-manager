@@ -1,0 +1,6 @@
+@GenomicData_HostAddress = http://localhost:5189
+
+GET {{GenomicData_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

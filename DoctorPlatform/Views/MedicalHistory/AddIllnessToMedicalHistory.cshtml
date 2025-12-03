@@ -1,0 +1,8 @@
+﻿@model DoctorPlatform.ViewModels.MedicalHistoryVM
+
+<h1>Illness successfuly added</h1>
+<form asp-action="AddIllnessToMedicalHistory" method="post">
+    <input type="hidden" name="illnessId" value="@Model.IllnessId" />
+    <input type="hidden" name="id" value="@Model.Id" />
+    <input type="submit" value="Continue" class="btn btn-primary" />
+</form>

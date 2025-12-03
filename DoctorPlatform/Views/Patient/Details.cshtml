@@ -1,0 +1,162 @@
+﻿@model DoctorPlatform.ViewModels.PatientVM
+
+@{
+    ViewData["Title"] = "Details";
+}
+
+<h1>Details</h1>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <dl class="row">
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.FirstName)
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.FirstName)
+            </dd>
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.LastName)
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.LastName)
+            </dd>
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.Oib)
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.Oib)
+            </dd>
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.DateOfBirth)
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.DateOfBirth)
+            </dd>
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.Sex)
+            </dt>
+            <dd class="col-sm-8">
+                @Html.DisplayFor(model => model.Sex)
+            </dd>
+        </dl>
+    </div>
+
+    <div class="col-md-6">
+        <dl class="row">
+                <dt class="col-sm-4">
+                    @Html.DisplayNameFor(model => model.MedicalHistory)
+                </dt>
+            <dd class="col-sm-8">
+                @if (Model.MedicalHistory != null && Model.MedicalHistory.Illnesses.Any())
+                {
+                    <div class="table-responsive" style="max-height: 300px; overflow-y: auto;">
+                        <table class="table table-bordered table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Illness Name</th>
+                                    <th>Start Date</th>
+                                    <th>End Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var illness in Model.MedicalHistory.Illnesses)
+                                {
+                                    <tr>
+                                        <td>@Html.DisplayFor(modelItem => illness.Name)</td>
+                                        <td>@Html.DisplayFor(modelItem => illness.StartDate)</td>
+                                        <td>@Html.DisplayFor(modelItem => illness.EndDate)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <p>No illnesses</p>
+                }
+            </dd>
+
+            <dt class="col-sm-4">
+                @Html.DisplayNameFor(model => model.Prescriptions)
+            </dt>
+
+            <dd class="col-sm-8">
+                @if (Model.Prescriptions != null && Model.Prescriptions.Any())
+                {
+                    <div class="table-responsive" style="max-height: 300px; overflow-y: auto;">
+                        <table class="table table-bordered table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Medication Name</th>
+                                    <th>Frequency</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.Prescriptions)
+                                {
+                                    <tr>
+                                        <td>@Html.DisplayFor(modelItem => item.MedicationName)</td>
+                                        <td>@Html.DisplayFor(modelItem => item.Frequency)</td>
+                                        <td>@Html.DisplayFor(modelItem => item.Date)</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <p>No prescriptions</p>
+                }
+            </dd>
+
+                <dt class="col-sm-4">
+                    @Html.DisplayNameFor(model => model.CheckUps)
+                </dt>
+            <dd class="col-sm-8">
+                @if (Model.CheckUps != null && Model.CheckUps.Any())
+                {
+                    <div class="table-responsive" style="max-height: 300px; overflow-y: auto;">
+                        <table class="table table-bordered table-sm">
+                            <thead>
+                                <tr>
+                                    <th>Check-Up Type</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model.CheckUps)
+                                {
+                                    <tr>
+                                        <td>@Html.DisplayFor(modelItem => item.CheckUpTypeName)</td>
+                                        <td>@Html.DisplayFor(modelItem => item.Date)</td>
+                                        <td>@Html.ActionLink("Details", "Details", "CheckUp", new { id = item.Id }, new { @class = "btn btn-primary" })</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                }
+                else
+                {
+                    <p>No check-ups</p>
+                }
+            </dd>
+        </dl>
+    </div>
+</div>
+<div>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Id }, new { @class = "btn btn-primary" })
+    <a asp-action="Index" class="btn btn-outline-secondary">Back to List</a>
+    <a asp-action="Create" asp-controller="CheckUp" asp-route-patientId="@Model.Id" class="btn btn-outline-secondary">Create CheckUp</a>
+    <a asp-action="Create" asp-controller="Prescription" asp-route-patientId="@Model.Id" class="btn btn-outline-secondary">Create prescription</a>
+    <a asp-action="Create" asp-controller="Illness" asp-route-medicalHistoryId="@Model?.MedicalHistory?.Id" class="btn btn-outline-secondary">Create Illness</a>
+</div>
+@section Styles {
+        <link href="https://cdn.datatables.net/1.10.24/css/jquery.dataTables.min.css" rel="stylesheet" />
+        <link rel="stylesheet" href="~/css/patient/details.css"/>
+}

@@ -1,0 +1,59 @@
+﻿@model IEnumerable<DoctorPlatform.ViewModels.MedicationVM>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>List of medications</h1>
+
+<p>
+    <a asp-action="Create" class="btn btn-outline-secondary">Add new medication</a>
+</p>
+<div class="items-container">
+    <table class="table table-striped" style="overflow-y:auto;">
+    <thead>
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.Name)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Description)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.Dosage)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.TypeOfMedication)
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Name)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Description)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.Dosage)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelItem => item.TypeOfMedication)
+                </td>
+                <td>
+                    @Html.ActionLink("Edit", "Edit", new { id = item.Id }, new { @class = "btn btn-outline-primary" })
+                    @Html.ActionLink("Details", "Details", new { id = item.Id }, new { @class = "btn btn-outline-secondary" })
+                    @Html.ActionLink("Delete", "Delete", new { id = item.Id }, new { @class = "btn btn-outline-danger"})
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+</div>
+@section Styles {
+    <link rel="stylesheet" href="~/css/patient/index.css" />
+}
